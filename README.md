@@ -1,0 +1,1 @@
+# world-cup-ai-predictor
